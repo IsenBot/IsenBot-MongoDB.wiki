@@ -1,1 +1,1 @@
-Welcome to the IsenBot-MongoDB wiki!
+isenBot v0.1.1
