@@ -1,6 +1,6 @@
 ## This pages is for the installation of the project
 
-First you need downloads the zip file of the project or clone this repositories  
+First you need to downloads the zip file of the project or clone this repositories  
 
 Then you have to :
 ```js
