@@ -7,7 +7,7 @@ Then you have to :
 # Install the dependencies
 npm install
 # Start the bot
-npm run start
+npm start
 ```
 Useful dev commands : 
 ```js
