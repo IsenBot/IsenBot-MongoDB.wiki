@@ -11,9 +11,8 @@ npm start
 ```
 Useful dev commands : 
 ```js
-# Test 
+# Test the code syntax and start the bot
 npm test
-# Will test the code syntax and start the bot
 ```
 
 
