@@ -13,6 +13,8 @@ Useful dev commands :
 ```js
 # Test the code syntax and start the bot
 npm test
+# Verifies the syntax
+npm lint
 ```
 
 
