@@ -1,3 +1,5 @@
+# Starting
+# Config
 # Project folders
 ## .github
 ## commands-builders
