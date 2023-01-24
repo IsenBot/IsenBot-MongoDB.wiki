@@ -2,7 +2,7 @@
 Check bot reactivity by sending command response time in ms.
 # invite
 Generate an invitation link for the current server.
-### options : 
+### options
 - `channel` : setup the channel invited users will land in.
 # hours
 Save an activity and its duration to database.
