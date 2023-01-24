@@ -1,6 +1,4 @@
-## About installation
-
-### You want to participate in the development of the project
+## You want to participate in the development of the project
 
 ***
 
@@ -24,7 +22,7 @@ Then you have to install the dependencies :
 npm install
 ```
 
-### You want to host the project
+## You want to host the project
 
 ***
 
