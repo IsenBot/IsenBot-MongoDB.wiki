@@ -1,22 +1,38 @@
-## This pages is for the installation of the project
+## About installation
 
-First you need to downloads the zip file of the project or clone this repositories  
+### You want to participate in the development of the project
 
-Then you have to :
-```js
-# Install the dependencies
+***
+
+
+First you need to downloads the zip file of the project or clone this repository
+
+```
+git clone https://github.com/IsenBot/IsenBot-MongoDB.git
+```
+
+Without permissions under this repo you'll have to fork the project
+
+The bot run with node >= 16.9.0. Verify your version with
+
+```
+node -v
+```
+
+Then you have to install the dependencies :
+```
 npm install
-# Start the bot
-npm start
-```
-Useful dev commands : 
-```js
-# Test the code syntax and start the bot
-npm test
-# Verifies the syntax
-npm lint
 ```
 
+### You want to host the project
 
-## Dependencies
-The bot run with node >= 16.9.0  
+***
+
+The bot run with node >= 16.9.0
+
+npm dev and run dependencies are separed in `package.json`.
+
+Install run dependancies only :
+```
+npm install --only=prod
+```
