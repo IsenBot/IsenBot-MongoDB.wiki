@@ -1,7 +1,4 @@
-## You want to participate in the development of the project
-
-***
-
+# You want to participate in the development of the project
 
 First you need to downloads the zip file of the project or clone this repository
 
@@ -22,9 +19,7 @@ Then you have to install the dependencies :
 npm install
 ```
 
-## You want to host the project
-
-***
+# You want to host the project
 
 The bot run with node >= 16.9.0
 
