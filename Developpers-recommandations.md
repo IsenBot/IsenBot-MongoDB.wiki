@@ -18,9 +18,7 @@ npm lint
 Developpers MUST write commits messages with knowledge of how auto versioning works
 
 Developpers SHOULD use a prompt (under 50 characters) description of changes as commit message first line. 
-> First line SHOULD NOT contain linking word as determiners or pronouns when not useful to comprehension
-
-> First line SHOULD NOT be a complete sentence with a conjugated verb and a point
+> First line MAY NOT be a complete & constructed sentence. Linking word as determiners or pronouns or punctuation MAY be omitted when not useful to comprehension. Verbs MAY be infinitive or participle form only.
 
 Developpers SHOULD describe precisely commit upgrades in others lines than the first
 
