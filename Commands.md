@@ -25,7 +25,7 @@ Play youtuve video soudtrack
 #### twitch
 Search twitch streamers
 ##### options
-- search : query to search on twwitch
+- search : query to search on twitch
 - langage : the langage of the streamer (noww available : english, french, spanish)
 - live : if the user is in live right now
 - limit : the number of user to fetch
